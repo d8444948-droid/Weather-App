@@ -628,6 +628,18 @@ export default function Page() {
             </>
           ) : null}
         </div>
+
+        <footer
+          style={{
+            textAlign: "center",
+            fontSize: 11,
+            letterSpacing: "0.05em",
+            opacity: 0.4,
+            paddingTop: 24,
+          }}
+        >
+          © {new Date().getFullYear()} Dharma. All rights reserved.
+        </footer>
       </div>
 
       <style>{`
